@@ -41,7 +41,7 @@ Complementary work on team composition, communication, information quality and s
 | [**AgentDropout**](https://github.com/wangzx1219/AgentDropout) · [Paper](https://aclanthology.org/2025.acl-long.1170/) | **Coordination:** Prune redundant agents and communication links across interaction rounds. **ACL 2025.** |
 | [**MASRubric (AgentDropoutV2)**](https://github.com/TonySY2/MASRubric) · [Paper](https://arxiv.org/abs/2602.23258) | **Information quality:** Audit intermediate messages using failure-distilled rubrics; pass, revise or withhold before propagation. |
 | [**AgentExit**](https://github.com/Coldmist-Lu/AgentExit) · [Paper](https://aclanthology.org/2025.findings-emnlp.1304/) | **Stopping:** Study early-exit instructions and completion verification to balance redundant steps against task progress. **EMNLP 2025 Findings.** |
-| [**DiffuAgent**](https://github.com/Coldmist-Lu/DiffuAgent) · [Project](https://coldmist-lu.github.io/DiffuAgent/) | **Backbones:** Evaluate diffusion LLMs in embodied and tool-calling workflows; identify their strengths and reliability limits. |
+| [**DiffuAgent**](https://github.com/Coldmist-Lu/DiffuAgent) · [Project](https://coldmist-lu.github.io/DiffuAgent/) | **Backbones:** Evaluate diffusion LLMs in embodied and tool-calling workflows; identify their strengths and reliability limits. **ACL 2026.** |
 
 ### Efficient reasoning & alignment
 
