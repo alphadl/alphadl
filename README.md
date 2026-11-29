@@ -9,23 +9,31 @@
 > 
 > <p align='left'>🔭 Working on the whole pipeline of LLM R&D and their human-centric applications, including efficient and sufficient training, alignment, evaluations, compression, multilinguality, multimodality, agentic application, and much more.</p>
 > 
-> <p align='left'>💪 I'm keen on bodybuilding (5 years+), marathon (completed first half marathon (126min) in Beijing-2016 and most recent half marathon (86min) in Sydney-2019😅. <b>will resume training in 2024</b>💪🏻). </p>
+> <p align='left'>💪 I'm keen on bodybuilding (5 years+), marathon (completed first half marathon (126min) in Beijing-2016 and most recent half marathon (86min) in Sydney-2019😅. <b>resumed training since 2024</b>💪🏻). </p>
 > 
 > <p align='left'>🥗 I (once😅) enjoy cooking. </p>
 > 
 > <p align='left'>🐈 I like to spend Sundays with my cats (two from 2020-2023, one from 2023). </p>
 > 
-> <p align='left'>🔥 <b>Recent open-source projects</b> — agentic AI (data, evaluation, context) and LLM alignment / policy optimization: </p>
+[Homepage](https://liamding.cc) · [Google Scholar](https://scholar.google.com/citations?user=lFCLvOAAAAAJ) · [X / @liangdingNLP](https://x.com/liangdingNLP) · [Hugging Face](https://huggingface.co/alphadl) · [小红书 / REDNote](https://www.xiaohongshu.com/user/profile/658f9d3b00000000220049be)
 
-* 🔄 [**AgentHER**](https://github.com/alphadl/AgentHER) 
-  *Hindsight relabeling of failed trajectories for training.*
-* 🧬 [**AgentSynth**](https://github.com/alphadl/AgentSynth) 
-  *Synthetic agent data from scratch with execution validation.*
-* 📏 [**AdaRubric**](https://github.com/alphadl/adarubrics) 
-  *Dynamic rubric evaluation for trajectory quality.*
-* 🗜️ [**trajectory_tokenization**](https://github.com/alphadl/trajectory_tokenization) 
-  *ReAct with compressed history for long-horizon context.*
-* 📡 [**SigFibPO**](https://github.com/alphadl/SigFibPO)
-  *SNR-calibrated trust regions and causal fiber residuals for multi-domain RLVR (research code + verl hook).*
+## Recent open-source projects
+
+### 3D tools & generation
+
+- [**mesh-repair-mcp**](https://github.com/alphadl/mesh-repair-mcp) — Inspect triangle meshes, repair copies, and compare results via CLI, Python or MCP, with Blender integration.
+- [**3d-gen-for-llm-builders**](https://github.com/alphadl/3d-gen-for-llm-builders) — A Chinese-language guide to 3D generation for LLM/VLM builders, covering Hunyuan3D, TRELLIS and latent diffusion.
+
+### Agentic AI: data, evaluation & context
+
+- [**AgentHER**](https://github.com/alphadl/AgentHER) — Recover training data from failed agent trajectories through hindsight goal relabeling.
+- [**AgentSynth**](https://github.com/alphadl/AgentSynth) — Generate synthetic agent training trajectories with execution-based validation.
+- [**AdaRubric**](https://github.com/alphadl/adarubrics) — Task-adaptive rubrics and dense reward signals for agent trajectory evaluation.
+- [**trajectory_tokenization**](https://github.com/alphadl/trajectory_tokenization) — Compress older ReAct history while keeping recent steps in full for bounded context.
+
+### LLM alignment & policy optimization
+
+- [**SigFibPO**](https://github.com/alphadl/SigFibPO) — SNR-calibrated trust regions and causal fiber residuals for multi-domain RLVR (research code + verl hook).
 
 ![](https://komarev.com/ghpvc/?username=alphadl)
+
