@@ -19,6 +19,27 @@
 
 **Research perspective:** [Grounded Scaling: Why Agentic AI Needs Deterministic Environments](https://arxiv.org/abs/2606.22495) — Reliable agents require verifiable outcomes and predictable environments alongside stronger models.
 
+## Selected community contributions
+
+I also contribute code, educational material and research curation to the wider NLP/ML community.
+
+| Repository | Stars | My contribution |
+| :--- | :--- | :--- |
+| [**MT-Reading-List · THUNLP-MT**](https://github.com/THUNLP-MT/MT-Reading-List) | [![GitHub stars](https://img.shields.io/github/stars/THUNLP-MT/MT-Reading-List?style=flat)](https://github.com/THUNLP-MT/MT-Reading-List/stargazers) | **Research curation:** Machine-translation literature, with [13 merged PRs](https://github.com/THUNLP-MT/MT-Reading-List/pulls?q=is%3Apr+author%3Aalphadl+is%3Amerged) across 2019–2021. |
+| [**OpenNMT-py**](https://github.com/OpenNMT/OpenNMT-py) | [![GitHub stars](https://img.shields.io/github/stars/OpenNMT/OpenNMT-py?style=flat)](https://github.com/OpenNMT/OpenNMT-py/stargazers) | **Code:** Contributed a distributed-training port-selection patch to reduce port collisions. [Merged PR](https://github.com/OpenNMT/OpenNMT-py/pull/876). |
+| [**DeepLearning-500-questions**](https://github.com/scutan90/DeepLearning-500-questions) | [![GitHub stars](https://img.shields.io/github/stars/scutan90/DeepLearning-500-questions?style=flat)](https://github.com/scutan90/DeepLearning-500-questions/stargazers) | **Educational content:** NAS/AutoML and PyTorch chapter updates. [Merged PR](https://github.com/scutan90/DeepLearning-500-questions/pull/395). |
+
+<details>
+<summary><b>More research curation contributions</b></summary>
+
+| Repository | Stars | My contribution |
+| :--- | :--- | :--- |
+| [**Prompt Engineering Guide**](https://github.com/dair-ai/Prompt-Engineering-Guide) | [![GitHub stars](https://img.shields.io/github/stars/dair-ai/Prompt-Engineering-Guide?style=flat)](https://github.com/dair-ai/Prompt-Engineering-Guide/stargazers) | Added a ChatGPT language-understanding paper to the research list. [Merged PR](https://github.com/dair-ai/Prompt-Engineering-Guide/pull/40). |
+| [**Awesome-LLM**](https://github.com/Hannibal046/Awesome-LLM) | [![GitHub stars](https://img.shields.io/github/stars/Hannibal046/Awesome-LLM?style=flat)](https://github.com/Hannibal046/Awesome-LLM/stargazers) | Added a ChatGPT evaluation paper to the literature list. [Merged PR](https://github.com/Hannibal046/Awesome-LLM/pull/7). |
+| [**NLP-progress**](https://github.com/sebastianruder/NLP-progress) | [![GitHub stars](https://img.shields.io/github/stars/sebastianruder/NLP-progress?style=flat)](https://github.com/sebastianruder/NLP-progress/stargazers) | Added SlotRefine benchmark results for joint intent detection and slot filling. [Merged PR](https://github.com/sebastianruder/NLP-progress/pull/569). |
+
+</details>
+
 ## Selected research
 
 ### Industrial & e-commerce AI · Alibaba
