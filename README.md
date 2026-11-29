@@ -31,13 +31,24 @@
 | [**PURE**](https://github.com/alibaba-multimodal-industrial-ai/PURE) · [Paper](https://huggingface.co/papers/2611.22343) | Diagnose multimodal identity matching at base and variant levels, from perception to evidence-grounded judgment. |
 | [**EcomBench**](https://huggingface.co/papers/2512.08868) | Realistic e-commerce agent evaluation spanning deep retrieval, multi-step reasoning and cross-source knowledge integration. |
 
-### Efficient reasoning & reliable agents
+### Agent systems: formation, coordination & stopping
+
+Complementary work on team composition, communication, information quality and stopping decisions.
+
+| Project | Focus |
+| :--- | :--- |
+| [**AgentInit**](https://github.com/1737423697/AgentInit) · [Paper](https://aclanthology.org/2025.findings-emnlp.636/) | **Formation:** Select complementary agent roles and expertise for effective collaboration. **EMNLP 2025 Findings.** |
+| [**AgentDropout**](https://github.com/wangzx1219/AgentDropout) · [Paper](https://aclanthology.org/2025.acl-long.1170/) | **Coordination:** Prune redundant agents and communication links across interaction rounds. **ACL 2025.** |
+| [**MASRubric (AgentDropoutV2)**](https://github.com/TonySY2/MASRubric) · [Paper](https://arxiv.org/abs/2602.23258) | **Information quality:** Audit intermediate messages using failure-distilled rubrics; pass, revise or withhold before propagation. |
+| [**AgentExit**](https://github.com/Coldmist-Lu/AgentExit) · [Paper](https://aclanthology.org/2025.findings-emnlp.1304/) | **Stopping:** Study early-exit instructions and completion verification to balance redundant steps against task progress. **EMNLP 2025 Findings.** |
+| [**DiffuAgent**](https://github.com/Coldmist-Lu/DiffuAgent) · [Project](https://coldmist-lu.github.io/DiffuAgent/) | **Backbones:** Evaluate diffusion LLMs in embodied and tool-calling workflows; identify their strengths and reliability limits. |
+
+### Efficient reasoning & alignment
 
 | Project | Focus |
 | :--- | :--- |
 | [**DDCA — Think Dense, Not Long**](https://github.com/alphadl/DDCA) · [Paper](https://arxiv.org/abs/2602.02099) | Separate correctness and length optimization, adapting reasoning-efficiency incentives to problem difficulty. |
 | [**InfoRM**](https://github.com/miaoyuchun/InfoRM) | Information-theoretic reward modeling to mitigate reward hacking in RLHF. **NeurIPS 2024.** |
-| [**DiffuAgent**](https://github.com/Coldmist-Lu/DiffuAgent) · [Project](https://coldmist-lu.github.io/DiffuAgent/) | Evaluate diffusion LLMs in embodied and tool-calling workflows; identify their strengths and reliability limits. |
 
 ### High-resolution multimodal perception
 
@@ -45,6 +56,18 @@
 | :--- | :--- |
 | [**HR-Bench / DC²**](https://github.com/DreamMr/HR-Bench) | Fine-grained 4K/8K image perception benchmark and a training-free perception framework. **AAAI 2025.** |
 | [**RAP**](https://github.com/DreamMr/RAP) | Retrieval-augmented perception for high-resolution images, bringing visual RAG to MLLMs. **ICML 2025 Oral.** |
+
+### Revisiting learning & adaptation
+
+A recurring research thread: diagnose overlooked failure modes in learning and adaptation, then design targeted fixes.
+
+| Study | Focus |
+| :--- | :--- |
+| [**NAT lexical choice / LCNAT**](https://github.com/alphadl/LCNAT) · [Paper](https://arxiv.org/abs/2012.14583) | Recover low-frequency lexical information lost through distillation in non-autoregressive translation. **ICLR 2021.** |
+| [**Revisiting token dropping**](https://aclanthology.org/2023.acl-long.579/) | Preserve semantic information while accelerating BERT pretraining with semantic-consistent token dropping (ScTD). **ACL 2023.** |
+| [**Revisiting KD / ATKD**](https://github.com/WHU-ZQH/ATKD) · [Paper](https://aclanthology.org/2024.acl-long.587/) | Explain why larger teachers can yield poorer students; adapt teaching to token-specific learning needs. **ACL 2024.** |
+| [**Revisiting demonstration selection**](https://github.com/Romainpkq/revisit_demon_selection_in_ICL) · [Paper](https://aclanthology.org/2024.acl-long.492/) | Select in-context examples using both data similarity and the inference model's understanding (TopK + ConE). **ACL 2024.** |
+| [**Revisiting catastrophic forgetting**](https://github.com/Li-Hyn/LLM_CatastrophicForgetting) · [Paper](https://aclanthology.org/2024.findings-emnlp.249/) | Connect forgetting to loss-landscape sharpness and mitigate it through sharpness-aware minimization. **EMNLP 2024 Findings.** |
 
 ## Open-source tools & learning resources
 
@@ -67,6 +90,7 @@
 <details>
 <summary><b>More research & open-source contributions</b></summary>
 
+- **NAT lexical-choice follow-ups:** [RLFW-NAT](https://github.com/alphadl/RLFW-NAT) (parallel data, ACL 2021) · [RLFW-NAT.mono](https://github.com/alphadl/RLFW-NAT.mono) (monolingual data, ACL 2022) · [Bottleneck_LC](https://github.com/alphadl/Bottleneck_LC) (unified study, Computer Speech & Language 2025).
 - [**Recursive Summarization / Rsum**](https://github.com/qingyue2014/Rsum) — Recursive summarization for long-term dialogue memory in LLMs.
 - [**Vega-MT**](https://github.com/JDEA-NLP/Vega-MT) — WMT 2022 champion translation system, with released models and inference scripts.
 - [**lookahead.pytorch**](https://github.com/alphadl/lookahead.pytorch) — A PyTorch implementation of the Lookahead optimizer.
