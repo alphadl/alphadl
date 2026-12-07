@@ -71,6 +71,7 @@ Complementary work on team composition, communication, information quality and s
 | :--- | :--- |
 | [**DDCA — Think Dense, Not Long**](https://github.com/alphadl/DDCA) · [Paper](https://arxiv.org/abs/2602.02099) | Separate correctness and length optimization, adapting reasoning-efficiency incentives to problem difficulty. |
 | [**InfoRM**](https://github.com/miaoyuchun/InfoRM) | Information-theoretic reward modeling to mitigate reward hacking in RLHF. **NeurIPS 2024.** |
+| [**ICD — Instruction Contrastive Decoding**](https://github.com/PostMindLab/ICD) · [Paper](https://aclanthology.org/2024.findings-acl.937/) | Reduce object and attribute hallucinations in large vision-language models by contrasting predictions under standard and perturbed instructions at inference. **ACL 2024 Findings.** |
 
 ### High-resolution multimodal perception
 
