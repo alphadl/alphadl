@@ -72,7 +72,7 @@ How can a model’s current predictions guide what it learns next? Early work se
 | Project | Focus |
 | :--- | :--- |
 | [**SE4PLMs**](https://github.com/WHU-ZQH/SE4PLMs) · [Paper](https://aclanthology.org/2023.findings-acl.254/) | **Pretraining:** Use model predictions to select underlearned tokens for masking and construct token-specific soft targets. **ACL 2023 Findings.** |
-| **Token-Level Self-Evolution** · [Paper](https://aclanthology.org/2023.acl-short.73/) | **Sequence generation:** Use current token losses to identify difficult targets and adapt label smoothing in sequence-to-sequence training. **ACL 2023.** |
+| **Token-Level Self-Evolution** · [Paper](https://aclanthology.org/2023.acl-short.73/) | **Sequence generation:** Use current token losses to identify difficult targets and adapt label smoothing in sequence-to-sequence training. **ACL 2023 · Best Paper Nomination.** |
 | [**SERS**](https://github.com/JerryWangJun/LLM_CL_SERS) · [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/087b346ca4d6dd6fcd0663ff6c9a6b69-Abstract-Conference.html) | **Continual learning:** Use synthetic replay and task similarity to retain earlier capabilities while learning new tasks. **NeurIPS 2025.** |
 | **HSIR — Better, Faster** · [Paper](https://proceedings.mlr.press/v306/zhong26c.html) | **Text reasoning:** Reuse verified prefixes from failed attempts to collect more solutions for hard problems, and filter redundant reasoning traces. **ICML 2026.** |
 | **VISTA — Learn to Think** · [Paper](https://proceedings.mlr.press/v306/zhong26e.html) | **Multimodal reasoning:** Reuse partially correct reasoning and use a visual attention score to select traces that rely more on the image. **ICML 2026.** |
