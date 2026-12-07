@@ -65,6 +65,20 @@ I also contribute code, educational material and research curation to the wider 
 | [**AgentExit**](https://github.com/Coldmist-Lu/AgentExit) · [Paper](https://aclanthology.org/2025.findings-emnlp.1304/) | **Stopping:** Study early-exit instructions and completion verification to balance redundant steps against task progress. **EMNLP 2025 Findings.** |
 | [**DiffuAgent**](https://github.com/Coldmist-Lu/DiffuAgent) · [Project](https://coldmist-lu.github.io/DiffuAgent/) | **Backbones:** Evaluate diffusion LLMs in embodied and tool-calling workflows; identify their strengths and reliability limits. **ACL 2026.** |
 
+### Self-evolution & self-improvement
+
+How can a model’s current predictions guide what it learns next? Early work selected underlearned tokens and adapted their training targets. Later work applies the same question to synthetic replay and self-generated reasoning.
+
+| Project | Focus |
+| :--- | :--- |
+| [**SE4PLMs**](https://github.com/WHU-ZQH/SE4PLMs) · [Paper](https://aclanthology.org/2023.findings-acl.254/) | **Pretraining:** Use model predictions to select underlearned tokens for masking and construct token-specific soft targets. **ACL 2023 Findings.** |
+| **Token-Level Self-Evolution** · [Paper](https://aclanthology.org/2023.acl-short.73/) | **Sequence generation:** Use current token losses to identify difficult targets and adapt label smoothing in sequence-to-sequence training. **ACL 2023.** |
+| [**SERS**](https://github.com/JerryWangJun/LLM_CL_SERS) · [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/087b346ca4d6dd6fcd0663ff6c9a6b69-Abstract-Conference.html) | **Continual learning:** Use synthetic replay and task similarity to retain earlier capabilities while learning new tasks. **NeurIPS 2025.** |
+| **HSIR — Better, Faster** · [Paper](https://proceedings.mlr.press/v306/zhong26c.html) | **Text reasoning:** Reuse verified prefixes from failed attempts to collect more solutions for hard problems, and filter redundant reasoning traces. **ICML 2026.** |
+| **VISTA — Learn to Think** · [Paper](https://proceedings.mlr.press/v306/zhong26e.html) | **Multimodal reasoning:** Reuse partially correct reasoning and use a visual attention score to select traces that rely more on the image. **ICML 2026.** |
+
+The early pretraining approach was used in the 6B [Vega v2 system](#vega-models--jd-explore-academy). Related work extended adaptive supervision to [few-shot classification with Mixup](https://aclanthology.org/2023.emnlp-main.555/) and [knowledge distillation for machine translation](https://aclanthology.org/2025.coling-main.686/).
+
 ### Efficient reasoning & alignment
 
 #### Efficient reasoning & inference
@@ -82,11 +96,10 @@ I also contribute code, educational material and research curation to the wider 
 | [**Intention Analysis (SafeLLM)**](https://github.com/alphadl/SafeLLM_with_IntentionAnalysis) · [Paper](https://aclanthology.org/2025.coling-main.199/) | Analyze user intent at inference time to improve resistance to jailbreaks. **COLING 2025.** |
 | [**ICD — Instruction Contrastive Decoding**](https://github.com/PostMindLab/ICD) · [Paper](https://aclanthology.org/2024.findings-acl.937/) | Reduce object and attribute hallucinations in large vision-language models by contrasting predictions under standard and perturbed instructions at inference. **ACL 2024 Findings.** |
 
-### Multimodal reasoning & perception
+### High-resolution multimodal perception
 
 | Project | Focus |
 | :--- | :--- |
-| **VISTA — Learn to Think** · [Paper](https://proceedings.mlr.press/v306/zhong26e.html) | Improve multimodal reasoning through self-training that favors reasoning traces grounded in visual evidence. **ICML 2026.** |
 | [**HR-Bench / DC²**](https://github.com/DreamMr/HR-Bench) | Fine-grained 4K/8K image perception benchmark and a training-free perception framework. **AAAI 2025.** |
 | [**RAP**](https://github.com/DreamMr/RAP) | Retrieval-augmented perception for high-resolution images, bringing visual RAG to MLLMs. **ICML 2025 Oral.** |
 
@@ -117,7 +130,7 @@ A recurring research thread: diagnose overlooked failure modes in learning and a
 | [**Revisiting token dropping**](https://aclanthology.org/2023.acl-long.579/) | Preserve semantic information while accelerating BERT pretraining with semantic-consistent token dropping (ScTD). **ACL 2023.** |
 | [**Revisiting KD / ATKD**](https://github.com/WHU-ZQH/ATKD) · [Paper](https://aclanthology.org/2024.acl-long.587/) | Explain why larger teachers can yield poorer students; adapt teaching to token-specific learning needs. **ACL 2024.** |
 | [**Revisiting demonstration selection**](https://github.com/Romainpkq/revisit_demon_selection_in_ICL) · [Paper](https://aclanthology.org/2024.acl-long.492/) | Select in-context examples using both data similarity and the inference model's understanding (TopK + ConE). **ACL 2024.** |
-| [**Revisiting catastrophic forgetting**](https://github.com/Li-Hyn/LLM_CatastrophicForgetting) · [Paper](https://aclanthology.org/2024.findings-emnlp.249/) | Connect forgetting to loss-landscape sharpness and mitigate it through sharpness-aware minimization. **EMNLP 2024 Findings.** |
+| [**Revisiting catastrophic forgetting**](https://github.com/Li-Hyn/LLM_CatastrophicForgetting) · [Paper](https://aclanthology.org/2024.findings-emnlp.249/) | Connect forgetting to loss-landscape sharpness and mitigate it through sharpness-aware minimization. **EMNLP 2024 Findings.** See [SERS](#self-evolution--self-improvement) for related work on synthetic replay. |
 
 ## Open-source tools & learning resources
 
