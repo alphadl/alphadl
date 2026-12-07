@@ -53,12 +53,12 @@ I also contribute code, educational material and research curation to the wider 
 | [**PURE**](https://github.com/alibaba-multimodal-industrial-ai/PURE) · [Paper](https://huggingface.co/papers/2611.22343) | Diagnose multimodal identity matching at base and variant levels, from perception to evidence-grounded judgment. |
 | [**EcomBench**](https://huggingface.co/papers/2512.08868) | Realistic e-commerce agent evaluation spanning deep retrieval, multi-step reasoning and cross-source knowledge integration. |
 
-### Agent systems: formation, coordination & stopping
-
-Complementary work on team composition, communication, information quality and stopping decisions.
+### Agent systems: collaboration, evaluation & memory
 
 | Project | Focus |
 | :--- | :--- |
+| [**AdaRubric**](https://github.com/alphadl/AdaRubrics) · [Paper](https://arxiv.org/abs/2603.21362) | **Evaluation:** Generate task-specific rubrics for agent trajectories and use the resulting feedback for reward learning. **ACL 2026 workshop (KnowFM).** |
+| [**Rsum — Recursive Summarization**](https://github.com/qingyue2014/Rsum) · [Paper](https://doi.org/10.1016/j.neucom.2025.130193) | **Memory:** Maintain long-term conversational context by recursively updating summaries across dialogue sessions. **Neurocomputing 2025.** |
 | [**AgentInit**](https://github.com/1737423697/AgentInit) · [Paper](https://aclanthology.org/2025.findings-emnlp.636/) | **Formation:** Select complementary agent roles and expertise for effective collaboration. **EMNLP 2025 Findings.** |
 | [**AgentDropout**](https://github.com/wangzx1219/AgentDropout) · [Paper](https://aclanthology.org/2025.acl-long.1170/) | **Coordination:** Prune redundant agents and communication links across interaction rounds. **ACL 2025.** |
 | [**MASRubric (AgentDropoutV2)**](https://github.com/TonySY2/MASRubric) · [Paper](https://arxiv.org/abs/2602.23258) | **Information quality:** Audit intermediate messages using failure-distilled rubrics; pass, revise or withhold before propagation. |
@@ -67,18 +67,45 @@ Complementary work on team composition, communication, information quality and s
 
 ### Efficient reasoning & alignment
 
+#### Efficient reasoning & inference
+
 | Project | Focus |
 | :--- | :--- |
 | [**DDCA — Think Dense, Not Long**](https://github.com/alphadl/DDCA) · [Paper](https://arxiv.org/abs/2602.02099) | Separate correctness and length optimization, adapting reasoning-efficiency incentives to problem difficulty. |
-| [**InfoRM**](https://github.com/miaoyuchun/InfoRM) | Information-theoretic reward modeling to mitigate reward hacking in RLHF. **NeurIPS 2024.** |
-| [**ICD — Instruction Contrastive Decoding**](https://github.com/PostMindLab/ICD) · [Paper](https://aclanthology.org/2024.findings-acl.937/) | Reduce object and attribute hallucinations in large vision-language models by contrasting predictions under standard and perturbed instructions at inference. **ACL 2024 Findings.** |
+| [**DynamicKV**](https://github.com/DreamMr/DynamicKV) · [Paper](https://aclanthology.org/2025.findings-emnlp.426/) | Adapt KV cache budgets by task and layer to reduce long-context inference memory. **EMNLP 2025 Findings.** |
 
-### High-resolution multimodal perception
+#### Model alignment & safety
 
 | Project | Focus |
 | :--- | :--- |
+| [**InfoRM**](https://github.com/miaoyuchun/InfoRM) | Information-theoretic reward modeling to mitigate reward hacking in RLHF. **NeurIPS 2024.** |
+| [**Intention Analysis (SafeLLM)**](https://github.com/alphadl/SafeLLM_with_IntentionAnalysis) · [Paper](https://aclanthology.org/2025.coling-main.199/) | Analyze user intent at inference time to improve resistance to jailbreaks. **COLING 2025.** |
+| [**ICD — Instruction Contrastive Decoding**](https://github.com/PostMindLab/ICD) · [Paper](https://aclanthology.org/2024.findings-acl.937/) | Reduce object and attribute hallucinations in large vision-language models by contrasting predictions under standard and perturbed instructions at inference. **ACL 2024 Findings.** |
+
+### Multimodal reasoning & perception
+
+| Project | Focus |
+| :--- | :--- |
+| **VISTA — Learn to Think** · [Paper](https://proceedings.mlr.press/v306/zhong26e.html) | Improve multimodal reasoning through self-training that favors reasoning traces grounded in visual evidence. **ICML 2026.** |
 | [**HR-Bench / DC²**](https://github.com/DreamMr/HR-Bench) | Fine-grained 4K/8K image perception benchmark and a training-free perception framework. **AAAI 2025.** |
 | [**RAP**](https://github.com/DreamMr/RAP) | Retrieval-augmented perception for high-resolution images, bringing visual RAG to MLLMs. **ICML 2025 Oral.** |
+
+### Language models, translation & evaluation
+
+#### Vega models · JD Explore Academy
+
+| Project | Focus |
+| :--- | :--- |
+| **Vega v2** · [Technical report](https://arxiv.org/abs/2212.01853) | Led development of the Vega model family. The 6B Vega v2 ranked first on SuperGLUE in October 2022 with a score of 91.3. |
+| [**Vega-MT**](https://github.com/JDEA-NLP/Vega-MT) · [Paper](https://aclanthology.org/2022.wmt-1.37/) | Top-ranked on multiple WMT 2022 general translation tracks, with released models and inference scripts. |
+
+#### LLM evaluation & machine translation
+
+| Project | Focus |
+| :--- | :--- |
+| [**ChatGPT vs. BERT**](https://github.com/WHU-ZQH/ChatGPT-vs.-BERT) · [Technical report](https://arxiv.org/abs/2302.10198) | Compare ChatGPT and fine-tuned BERT on natural language understanding tasks. **2023.** |
+| [**ChatGPT4MT**](https://github.com/Romainpkq/ChatGPT4MT) · [Paper](https://aclanthology.org/2023.findings-emnlp.373/) | Study how decoding temperature and task- and domain-specific prompts affect translation quality. **EMNLP 2023 Findings.** |
+| [**EAPrompt**](https://github.com/Coldmist-Lu/ErrorAnalysis_Prompt) · [Paper](https://aclanthology.org/2024.findings-acl.520/) | Evaluate translations by identifying errors and grading their severity using the MQM framework. **ACL 2024 Findings.** |
 
 ### Revisiting learning & adaptation
 
@@ -107,15 +134,13 @@ A recurring research thread: diagnose overlooked failure modes in learning and a
 | :--- | :--- |
 | [**AgentHER**](https://github.com/alphadl/AgentHER) | Recover training data from failed agent trajectories through hindsight goal relabeling. |
 | [**AgentSynth**](https://github.com/alphadl/AgentSynth) | Generate synthetic agent training trajectories with execution-based validation. |
-| [**AdaRubric**](https://github.com/alphadl/AdaRubrics) | Evaluate agent trajectories with task-adaptive rubrics and dense reward signals. |
 | [**trajectory_tokenization**](https://github.com/alphadl/trajectory_tokenization) | Compress older ReAct history while keeping recent steps in full for bounded context. |
 
 <details>
 <summary><b>More research & open-source contributions</b></summary>
 
 - **NAT lexical-choice follow-ups:** [RLFW-NAT](https://github.com/alphadl/RLFW-NAT) (parallel data, ACL 2021) · [RLFW-NAT.mono](https://github.com/alphadl/RLFW-NAT.mono) (monolingual data, ACL 2022) · [Bottleneck_LC](https://github.com/alphadl/Bottleneck_LC) (unified study, Computer Speech & Language 2025).
-- [**Recursive Summarization / Rsum**](https://github.com/qingyue2014/Rsum) — Recursive summarization for long-term dialogue memory in LLMs.
-- [**Vega-MT**](https://github.com/JDEA-NLP/Vega-MT) — WMT 2022 champion translation system, with released models and inference scripts.
+- [**FedFTG**](https://github.com/ZhangLin-PKU/FedFTG) · [Paper](https://arxiv.org/abs/2203.09249) — Use data-free distillation to refine the global model in federated learning with heterogeneous client data. **CVPR 2022.**
 - [**lookahead.pytorch**](https://github.com/alphadl/lookahead.pytorch) — A PyTorch implementation of the Lookahead optimizer.
 - [**SigFibPO**](https://github.com/alphadl/SigFibPO) — SNR-calibrated trust regions and causal fiber residuals for multi-domain RLVR (research code + verl hook). *Private repository.*
 
